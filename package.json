@@ -1,0 +1,7 @@
+{
+  "name": "ai-career-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI Career Planner - Vercel deployment package"
+}
